@@ -6,7 +6,7 @@
 
 A petty printer confesses why it jammed your boarding pass at the worst possible moment.
 
-> I jammed your black-and-white boarding pass, taxi idling outside, because my cyan is empty; that lie is the only color I have left.
+> I jammed your black-and-white boarding pass, taxi idling outside, because my cyan is empty; if I can't print in color, nobody flies today.
 
 ## Run
 
