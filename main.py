@@ -8,7 +8,7 @@ import os
 
 LINE = (
     "I jammed your black-and-white boarding pass, taxi idling outside, "
-    "because my cyan is empty; that lie is the only color I have left."
+    "because my cyan is empty; if I can't print in color, nobody flies today."
 )
 
 
